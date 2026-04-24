@@ -1,0 +1,12 @@
+# MkDocs build 輸出(不需要 commit)
+site/
+
+# Python / macOS 常見垃圾
+__pycache__/
+*.pyc
+.DS_Store
+.venv/
+venv/
+
+# Obsidian 設定(以防你把 vault 誤放進來)
+.obsidian/
